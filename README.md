@@ -54,20 +54,6 @@ START → intake → check_clarity
                     merge_stats ──────────────────────────→ write_brief → END
 ```
 
-| Requirement | Where it is |
-|---|---|
-| Typed state | `scout/state.py` (reducers on the append-only fields) |
-| Pause with `interrupt()`, resume with `Command(resume=...)` | `clarify` and `approve_plan` in `scout/nodes.py` |
-| Checkpointer on the same thread | `MemorySaver` in `scout/graph.py` |
-| Two routing decisions as conditional edges | `route_clarity` and `route_after_fetch` |
-| Jobs API as a `@tool` bound to the model | `search_jobs` in `scout/tools.py` |
-| Structured output with Pydantic | `scout/schemas.py`, `call_structured` in `scout/llm.py` |
-| Second pause (approve or edit the plan) | `approve_plan` in `scout/nodes.py` |
-| Parallel batches with `Send` | `route_after_fetch` and `analyse_batch` |
-| Retries and fallback model | `call_structured` in `scout/llm.py` |
-| Web UI that handles both pauses | `app.py` (Streamlit dashboard) |
-| Long-term memory (bonus) | `InMemoryStore` remembers the currency preference |
-
 ---
 
 ## Key design decisions
