@@ -1,9 +1,16 @@
-langgraph>=0.4
-langchain>=0.3
-langchain-core>=0.3
-langchain-openai>=0.3        # default provider; swap for langchain-anthropic / langchain-google-genai
-langchain-anthropic>=0.3     # optional
-requests>=2.31
-python-dotenv>=1.0
-pydantic>=2.6
-streamlit>=1.35              # only for the web UI
+# Agent framework
+langgraph>=1.3
+langchain>=1.6
+langchain-core>=1.9
+
+# LLM providers (main model: Groq, fallback model: Google Gemini)
+langchain-groq>=1.2
+langchain-google-genai>=4.6
+
+# Jobs API calls
+requests>=2.34
+python-dotenv>=1.2
+pydantic>=2.14
+
+# Web interface 
+streamlit>=1.68
