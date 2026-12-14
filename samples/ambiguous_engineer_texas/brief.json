@@ -1,0 +1,245 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "summary": "The Austin market shows strong demand for Software Engineers, with 89 active postings from a wide range of 46 employers. Salary transparency is limited to 15 postings, and core skills such as c++ are commonly required, indicating a competitive landscape for talent acquisition.",
+  "insights": [
+    {
+      "statement": "There are 89 recent Software Engineer postings, indicating active demand in the Austin market.",
+      "confidence": "High",
+      "n_postings": 89
+    },
+    {
+      "statement": "These postings come from 46 distinct employers, showing that demand is spread across many companies.",
+      "confidence": "High",
+      "n_postings": 46
+    },
+    {
+      "statement": "Elastic accounts for the largest single share with 12 postings, representing about 13% of the total demand.",
+      "confidence": "Medium",
+      "n_postings": 12
+    },
+    {
+      "statement": "Only 15 postings disclose salary, with a median annual pay of $169,050 USD.",
+      "confidence": "Medium",
+      "n_postings": 15
+    },
+    {
+      "statement": "The skill c++ appears in 8 postings, making it the most frequently mentioned technical requirement.",
+      "confidence": "Low",
+      "n_postings": 8
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": {
+      "low": 151500.0,
+      "median": 169050.0,
+      "high": 192875.0,
+      "currency": "USD",
+      "period": "annual",
+      "n_postings": 15
+    },
+    "top_skills": [
+      "c++",
+      "python",
+      "linux",
+      "java",
+      "c"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "Demand is distributed across many employers (46) with moderate salary disclosure (15 postings) and no single employer dominates, suggesting a competitive hiring environment."
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "Which engineering discipline are you looking for? (e.g., software, civil, mechanical, electrical)",
+        "answer": "Software"
+      },
+      {
+        "question": "Do you want candidates from a specific city in Texas or the entire state?",
+        "answer": "Austin"
+      }
+    ],
+    "postings_fetched": 94,
+    "postings_analysed": 89,
+    "broaden_retries": 0,
+    "assumptions": [
+      "Requested 'Engineer, Texas'; researched 'Software Engineer, Austin, Texas' after clarification.",
+      "Interpreted generic role 'Engineer' with clarification as 'Software Engineer'.",
+      "Location 'Austin, Texas' interpreted as city-level location within the United States.",
+      "Assumed country code 'us' for Texas.",
+      "Skill counts come from Adzuna's short description snippets, so they are lower bounds, not full-posting counts."
+    ],
+    "warnings": []
+  },
+  "evidence": {
+    "relevant_postings": 89,
+    "total_after_dedupe": 94,
+    "recency": {
+      "median_age_days": 7,
+      "share_last_7_days": 0.54
+    },
+    "top_employers": [
+      {
+        "employer": "Elastic",
+        "postings": 12
+      },
+      {
+        "employer": "Oracle Corporation",
+        "postings": 8
+      },
+      {
+        "employer": "Oracle",
+        "postings": 8
+      },
+      {
+        "employer": "Amazon",
+        "postings": 5
+      },
+      {
+        "employer": "IBM",
+        "postings": 4
+      },
+      {
+        "employer": "Procore",
+        "postings": 3
+      },
+      {
+        "employer": "Jobot",
+        "postings": 2
+      },
+      {
+        "employer": "Housecall Pro",
+        "postings": 2
+      }
+    ],
+    "distinct_employers": 46,
+    "top_titles": [
+      {
+        "title": "software engineer",
+        "postings": 12
+      },
+      {
+        "title": "software developer 2",
+        "postings": 4
+      },
+      {
+        "title": "wireless software engineer",
+        "postings": 3
+      },
+      {
+        "title": "software developer 3",
+        "postings": 3
+      },
+      {
+        "title": "senior software developer",
+        "postings": 3
+      },
+      {
+        "title": "software developer",
+        "postings": 3
+      }
+    ],
+    "salary": {
+      "n": 15,
+      "median": 169050,
+      "p25": 151500,
+      "p75": 192875,
+      "currency": "USD",
+      "period": "annual",
+      "converted_from_hourly": 0
+    },
+    "salary_disclosure_share": 0.17,
+    "skills": [
+      {
+        "skill": "c++",
+        "postings": 8,
+        "share": 0.09
+      },
+      {
+        "skill": "python",
+        "postings": 7,
+        "share": 0.08
+      },
+      {
+        "skill": "linux",
+        "postings": 6,
+        "share": 0.07
+      },
+      {
+        "skill": "java",
+        "postings": 5,
+        "share": 0.06
+      },
+      {
+        "skill": "c",
+        "postings": 5,
+        "share": 0.06
+      },
+      {
+        "skill": "typescript",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "5g nr",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "4g lte",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "oracle cloud infrastructure",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "lucene",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "machine learning",
+        "postings": 2,
+        "share": 0.02
+      },
+      {
+        "skill": "google cloud",
+        "postings": 2,
+        "share": 0.02
+      }
+    ],
+    "skills_sample_size": 89,
+    "currency": "USD",
+    "sample_urls": [
+      "https://www.adzuna.com/land/ad/5996272974?se=5m8MFjj38RGj6o5JssM-ew&utm_medium=api&utm_source=f7d9dfbb&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+      "https://www.adzuna.com/land/ad/5996272946?se=5m8MFjj38RGj6o5JssM-ew&utm_medium=api&utm_source=f7d9dfbb&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
+      "https://www.adzuna.com/land/ad/5975947797?se=5m8MFjj38RGj6o5JssM-ew&utm_medium=api&utm_source=f7d9dfbb&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+      "https://www.adzuna.com/land/ad/5994772344?se=5m8MFjj38RGj6o5JssM-ew&utm_medium=api&utm_source=f7d9dfbb&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16",
+      "https://www.adzuna.com/land/ad/5996233668?se=5m8MFjj38RGj6o5JssM-ew&utm_medium=api&utm_source=f7d9dfbb&v=3DEFFA7812012CFBA687245655CD15B220ED94EE"
+    ],
+    "search_plan": {
+      "role": "Software Engineer",
+      "country": "us",
+      "titles": [
+        "Software Engineer",
+        "Software Developer",
+        "Backend Engineer",
+        "Full Stack Engineer"
+      ],
+      "location": "Austin, Texas",
+      "max_days_old": 30,
+      "target_postings": 100,
+      "assumptions": [
+        "Interpreted generic role 'Engineer' with clarification as 'Software Engineer'.",
+        "Location 'Austin, Texas' interpreted as city-level location within the United States.",
+        "Assumed country code 'us' for Texas."
+      ]
+    }
+  }
+}
