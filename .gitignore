@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+Joveo_Talent_Agent_Assessment.pdf
+.agents/
+.claude/

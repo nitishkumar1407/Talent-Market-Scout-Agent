@@ -1,0 +1,9 @@
+langgraph>=0.4
+langchain>=0.3
+langchain-core>=0.3
+langchain-openai>=0.3        # default provider; swap for langchain-anthropic / langchain-google-genai
+langchain-anthropic>=0.3     # optional
+requests>=2.31
+python-dotenv>=1.0
+pydantic>=2.6
+streamlit>=1.35              # only for the web UI
