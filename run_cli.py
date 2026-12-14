@@ -1,4 +1,3 @@
-"""CLI: python run_cli.py "Engineer" "Texas" [--approve-plan] [--out samples/run1]"""
 import argparse, json, uuid
 from pathlib import Path
 from langgraph.types import Command

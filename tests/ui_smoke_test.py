@@ -1,5 +1,3 @@
-"""Headless UI test (Streamlit AppTest) with a fake model and fake jobs API: no keys needed.
-Covers: clear run, clarify pause + resume, plan-approval pause + resume, results tabs render."""
 import os, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]

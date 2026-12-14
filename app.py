@@ -1,10 +1,3 @@
-"""Talent Market Scout: interactive dashboard.  Run:  streamlit run app.py
-
-The UI is a thin layer over the LangGraph agent. It streams node updates live, shows the two
-human-in-the-loop pauses (clarifying questions, plan approval) as forms, and resumes the same
-thread with Command(resume=...). All numbers shown come from the brief's `evidence`, which is
-computed in Python (scout/stats.py), not by the model.
-"""
 import json
 import os
 import uuid
@@ -230,7 +223,7 @@ elif S.status == "paused":
             run_graph(Command(resume="approve" if same else edits))
             st.rerun()
 
-else:  # done
+else:  
     item = S.history[view_idx if view_idx is not None else -1]
     brief, trail = item["state"]["brief"], item["trail"]
     ev, rn, rec = brief["evidence"], brief["run_notes"], brief["recommendations"]

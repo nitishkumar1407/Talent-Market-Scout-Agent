@@ -1,4 +1,3 @@
-"""Offline end-to-end test: fake LLM + fake jobs API. Verifies pause/resume, broaden loop, Send fan-out, stats."""
 import sys, uuid, os
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
