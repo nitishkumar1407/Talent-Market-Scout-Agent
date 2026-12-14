@@ -9,7 +9,6 @@ I built this as my technical assessment for the AI Enablement Intern role at Jov
 - Write-up: [`WRITEUP.md`](https://github.com/nitishkumar1407/Talent-Market-Scout-Agent/blob/main/WRITEUP.md)
 - Live app: https://talent-market-scout-agent-07.streamlit.app/
   (free hosting sleeps when idle, so the first load can take about a minute)
-- Demo walkthrough: TODO: add link before submitting
 
 ---
 
