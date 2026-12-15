@@ -171,8 +171,6 @@ Secrets are entered in the Community Cloud settings and are never stored in the 
 
 Each folder has `brief.md`, `brief.json` and `questions.json` (the questions the agent asked, empty for the clear run).
 
-Job data is live, so a rerun on a different day can give different numbers. The sample files are one snapshot.
-
 ---
 
 ## Project structure
