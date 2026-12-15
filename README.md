@@ -56,41 +56,6 @@ START → intake → check_clarity
 
 ---
 
-## Key design decisions
-
-**1. Code does the maths and the model does the reading.**
-Counts, medians, percentiles and skill tallies are computed in Python (`scout/stats.py`). The LLM only does two things:
-it extracts skills from each posting, and it writes the narrative from numbers that code already computed. So the
-model cannot invent a median, and each number can be traced back to postings.
-
-**2. Confidence tags are set by code, not by the model.**
-
-| Tag | Rule |
-|---|---|
-| High | 30 or more supporting postings |
-| Medium | 10 to 29 supporting postings |
-| Low | fewer than 10 supporting postings |
-
-A salary insight is capped at Medium if fewer than 30% of postings disclose pay. The reasoning: below about 10
-postings a single employer can dominate the result, and from about 30 a median or percentage is reasonably stable.
-The model's claimed count is also clamped to the real count.
-
-**3. Salary handling.**
-Salaries that Adzuna only *estimated* are excluded, because they are not employer-disclosed. Very small values are
-treated as hourly and converted to annual. The brief reports how many postings back the salary band.
-
-**4. Skills are counted once per posting.**
-Spelling variants are merged, for example "Postgres" and "PostgreSQL", or "MS Excel" and "Excel", using an alias
-table plus the model's canonical naming. A skill is recommended only if at least 2 postings (and 5% of the sample)
-mention it.
-
-**5. The agent degrades gracefully instead of crashing.**
-A failed batch adds a warning and the run continues. API errors are returned as data, not exceptions. If the model
-makes no tool call, or produces a malformed one, a plain search runs for each title. If the main model gives
-malformed output, the fallback model is used. If no postings are found, the brief says so instead of inventing numbers.
-
----
-
 ## Setup
 
 Python 3.11 is recommended. It is the version I developed and deployed on.
@@ -153,7 +118,7 @@ python tests/smoke_test.py        # graph: pause, resume, broaden loop, batches,
 python tests/ui_smoke_test.py     # dashboard: both pauses and the results page
 ```
 
-Optional flags for the CLI: `--seniority`, `--remote`, `--currency`, `--approve-plan`, `--out <folder>`.
+---
 
 ### The dashboard (`app.py`)
 
