@@ -4,7 +4,6 @@ A human-in-the-loop AI agent, built with **LangGraph** and **LangChain**, that t
 *"Data Analyst, Bangalore"* into an evidence-backed talent market brief: how many jobs are open, what they pay,
 which skills employers ask for, and how hard the role is likely to be to hire.
 
-I built this as my technical assessment for the AI Enablement Intern role at Joveo.
 
 - Write-up: [`WRITEUP.md`](https://github.com/nitishkumar1407/Talent-Market-Scout-Agent/blob/main/WRITEUP.md)
 - Live app: https://talent-market-scout-agent-07.streamlit.app/
